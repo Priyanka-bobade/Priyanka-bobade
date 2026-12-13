@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Dr. Priyanka Bobade 👋
 
-<!--
-**Priyanka-bobade/Priyanka-bobade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+🎓 PhD in Business Management  
+🎓 MBA  
+💼 Technology Transformation Professional  
+🤖 AI Safety & Responsible AI Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+
+- AI Alignment
+- AI Governance
+- Responsible AI
+- LLM Evaluation
+- Python for AI
+
+## Connect With Me
+
+LinkedIn:
+https://www.linkedin.com/in/priyanka-bobade-920019249/
